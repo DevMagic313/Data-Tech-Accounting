@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Vibrant Color Blast Theme */
+    /* Teal blue - Cool, calming vibe */
+    --teal-blue-hsl: 191 100% 33%;
+    /* Electric Blue - Energetic & youthful */
+    --electric-blue-hsl: 204 100% 50%;
+    /* Sunset Yellow - Warm, cheerful */
+    --sunset-yellow-hsl: 40 100% 63%;
+    /* Hot Pink/Fuchsia - Bold & fun */
+    --hot-pink-hsl: 330 100% 50%;
+    /* Maroon/Deep Wine - Elegant, strong */
+    --maroon-hsl: 345 100% 25%;
+
+    --background: 191 30% 95%;
+    --foreground: 345 50% 25%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 345 50% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 345 50% 25%;
+
+    --primary: 191 100% 33%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 204 100% 50%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 40 100% 63%;
+    --accent-foreground: 345 50% 25%;
+
+    --destructive: 330 100% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 191 30% 85%;
+    --input: 191 30% 85%;
+    --ring: 191 100% 33%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 345 50% 25%;
+    --sidebar-primary: 191 100% 33%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 40 100% 63%;
+    --sidebar-accent-foreground: 345 50% 25%;
+    --sidebar-border: 191 30% 85%;
+    --sidebar-ring: 204 100% 50%;
+  }
+
+  .dark {
+    --background: 345 50% 15%;
+    --foreground: 210 40% 98%;
+
+    --card: 345 50% 15%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 345 50% 15%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 191 100% 33%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 204 100% 40%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 40 80% 50%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 330 90% 40%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 191 70% 40%;
+    
+    --sidebar-background: 345 50% 15%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 191 100% 33%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 40 80% 50%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 345 30% 25%;
+    --sidebar-ring: 204 100% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
