@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import {
@@ -67,8 +67,12 @@ export const Navbar = () => {
 
   const isActive = (path: string) => location.pathname === path;
 
+  const navigate = useNavigate();
+  
   const handleGetInTouch = () => {
-    window.location.href = '/contact';
+    // Use React Router navigation instead of window.location
+    // This prevents issues with client-side routing on Netlify
+    navigate('/contact');
     setIsMobileMenuOpen(false);
   };
 
