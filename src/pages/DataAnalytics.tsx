@@ -34,20 +34,20 @@ const DataAnalytics = () => {
     <div className="min-h-screen bg-gradient-to-b from-[hsl(var(--teal-blue-hsl)/10)] to-[hsl(var(--electric-blue-hsl)/5)]">
       <Navbar />
       
-      <section className="py-20">
+      <section className="py-20 bg-gradient-to-r from-blue-100 via-cyan-50 to-teal-100 animate-gradient-x">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16">
-            <h1 className="text-4xl lg:text-6xl font-bold text-[hsl(var(--maroon-hsl))] mb-6 flex items-center justify-center gap-3">
-              <BarChart3 className="w-10 h-10 text-[hsl(var(--electric-blue-hsl))]" />
+            <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6 flex items-center justify-center gap-3 animate-fade-in-up">
+              <BarChart3 className="w-10 h-10 text-blue-500 animate-pulse" />
               <span>
-              Advanced <span className="text-[hsl(var(--electric-blue-hsl))]">Data Analytics</span></span>
+              Advanced <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-cyan-500">Data Analytics</span></span>
             </h1>
-            <p className="text-xl text-[hsl(var(--maroon-hsl)/80%)] font-medium max-w-3xl mx-auto mb-8">
+            <p className="text-xl text-slate-700 font-medium max-w-3xl mx-auto mb-8 animate-fade-in-up animation-delay-200">
               Transform your financial data into actionable insights. Our advanced analytics platform 
               helps you understand your business performance and make data-driven decisions.
             </p>
-            <Link to="/contact">
-              <Button size="lg" className="bg-[hsl(var(--hot-pink-hsl))] hover:bg-[hsl(var(--maroon-hsl))] text-white transition-all duration-300">
+            <Link to="/contact" className="animate-fade-in-up animation-delay-300 inline-block">
+              <Button size="lg" className="bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-cyan-500 hover:to-blue-500 text-white shadow-lg hover:shadow-xl transition-all duration-300">
                 Explore Analytics
                 <ArrowRight className="w-5 h-5 ml-2" />
               </Button>
