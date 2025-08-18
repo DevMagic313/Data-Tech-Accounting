@@ -38,20 +38,18 @@ const TaxServices = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Hero Section */}
           <div className="text-center mb-12 sm:mb-16">
-            <div className="bg-[hsl(var(--electric-blue-hsl)/15)] w-16 h-16 sm:w-20 sm:h-20 rounded-full flex items-center justify-center mx-auto mb-4 sm:mb-6">
-        <FileText className="w-8 h-8 sm:w-10 sm:h-10 text-[hsl(var(--electric-blue-hsl))]" aria-hidden="true" />
-            </div>
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[hsl(var(--maroon-hsl))] mb-4 sm:mb-6 px-2">
+            <FileText className="w-16 h-16 sm:w-20 sm:h-20 text-[hsl(var(--hot-pink-hsl))] mx-auto mb-4 sm:mb-6" aria-hidden="true" />
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-4 sm:mb-6 px-2">
               Expert <span className="text-[hsl(var(--electric-blue-hsl))]">Tax Services</span>
             </h1>
-            <p className="text-lg sm:text-xl text-[hsl(var(--teal-blue-hsl))] font-medium max-w-3xl mx-auto mb-6 sm:mb-8 px-4">
+            <p className="text-lg sm:text-xl text-slate-700 font-medium max-w-3xl mx-auto mb-6 sm:mb-8 px-4">
               Maximize your tax savings with our comprehensive tax preparation and planning services. 
               Our certified tax professionals ensure compliance while minimizing your tax liability.
             </p>
             <Link to="/contact">
-              <Button size="lg" className="bg-[hsl(var(--hot-pink-hsl))] hover:bg-[hsl(var(--maroon-hsl))] text-white px-6 py-3 sm:px-8 sm:py-4 text-base sm:text-lg">
+              <Button size="lg" className="bg-[hsl(var(--electric-blue-hsl))] hover:bg-[hsl(var(--teal-blue-hsl))] text-white font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
                 Schedule Consultation
-                <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 ml-2" aria-hidden="true" />
+                <ArrowRight className="w-5 h-5 ml-2" aria-hidden="true" />
               </Button>
             </Link>
           </div>
@@ -60,11 +58,9 @@ const TaxServices = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 mb-12 sm:mb-16">
             {services.map((service, index) => (
               <div key={index} className="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border border-[hsl(var(--electric-blue-hsl)/20)] hover:shadow-xl transition-shadow">
-                <div className="bg-[hsl(var(--hot-pink-hsl)/15)] w-12 h-12 sm:w-16 sm:h-16 rounded-full flex items-center justify-center mb-4 sm:mb-6">
-            <service.icon className="w-6 h-6 sm:w-8 sm:h-8 text-[hsl(var(--hot-pink-hsl))]" aria-hidden="true" />
-                </div>
-                <h3 className="text-xl sm:text-2xl font-bold text-[hsl(var(--maroon-hsl))] mb-3 sm:mb-4">{service.title}</h3>
-                <p className="text-[hsl(var(--teal-blue-hsl))] font-medium text-base sm:text-lg leading-relaxed">{service.description}</p>
+                <service.icon className="w-12 h-12 sm:w-16 sm:h-16 text-[hsl(var(--hot-pink-hsl))] mb-4 sm:mb-6" aria-hidden="true" />
+                <h3 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3 sm:mb-4">{service.title}</h3>
+                <p className="text-slate-700 font-medium text-base sm:text-lg leading-relaxed">{service.description}</p>
               </div>
             ))}
           </div>
@@ -109,7 +105,7 @@ const TaxServices = () => {
               </h2>
               <div className="space-y-4 sm:space-y-6">
                 <div className="flex gap-3 sm:gap-4">
-                  <CheckCircle className="w-5 h-5 sm:w-6 sm:h-6 text-green-500 flex-shrink-0 mt-1" aria-hidden="true" />
+                  <CheckCircle className="w-8 h-8 sm:w-10 sm:h-10 text-[hsl(var(--green-hsl))] flex-shrink-0 mt-0" aria-hidden="true" />
                   <div>
                     <h3 className="text-lg sm:text-xl font-semibold text-slate-900 mb-2">Certified Tax Professionals</h3>
                     <p className="text-slate-600 text-sm sm:text-base leading-relaxed">Our team includes CPAs and Enrolled Agents with extensive tax expertise.</p>
@@ -117,7 +113,7 @@ const TaxServices = () => {
                 </div>
                 
                 <div className="flex gap-3 sm:gap-4">
-                  <CheckCircle className="w-5 h-5 sm:w-6 sm:h-6 text-green-500 flex-shrink-0 mt-1" aria-hidden="true" />
+                  <CheckCircle className="w-8 h-8 sm:w-10 sm:h-10 text-[hsl(var(--green-hsl))] flex-shrink-0 mt-0" aria-hidden="true" />
                   <div>
                     <h3 className="text-lg sm:text-xl font-semibold text-slate-900 mb-2">Maximum Deductions</h3>
                     <p className="text-slate-600 text-sm sm:text-base leading-relaxed">We identify every possible deduction to minimize your tax liability.</p>
@@ -125,7 +121,7 @@ const TaxServices = () => {
                 </div>
                 
                 <div className="flex gap-3 sm:gap-4">
-                  <CheckCircle className="w-5 h-5 sm:w-6 sm:h-6 text-green-500 flex-shrink-0 mt-1" aria-hidden="true" />
+                  <CheckCircle className="w-8 h-8 sm:w-10 sm:h-10 text-[hsl(var(--green-hsl))] flex-shrink-0 mt-0" aria-hidden="true" />
                   <div>
                     <h3 className="text-lg sm:text-xl font-semibold text-slate-900 mb-2">Year-Round Support</h3>
                     <p className="text-slate-600 text-sm sm:text-base leading-relaxed">Tax planning and support available throughout the year, not just during tax season.</p>
@@ -143,8 +139,9 @@ const TaxServices = () => {
               and ensure full compliance with tax regulations.
             </p>
             <Link to="/contact">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white px-6 py-3 sm:px-8 sm:py-4 text-base sm:text-lg">
+              <Button size="lg" className="bg-[hsl(var(--electric-blue-hsl))] hover:bg-[hsl(var(--teal-blue-hsl))] text-white font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
                 Get Your Free Tax Consultation
+                <ArrowRight className="w-5 h-5 ml-2" />
               </Button>
             </Link>
           </div>
