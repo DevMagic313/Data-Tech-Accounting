@@ -4,7 +4,7 @@ import { Navbar } from '../../components/Navbar';
 import { Footer } from '../../components/Footer';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { ShoppingCart, BarChart3, Calculator, TrendingUp, Users, Shield } from 'lucide-react';
+import { ShoppingCart, BarChart3, Calculator, TrendingUp, Users, Shield, ArrowRight } from 'lucide-react';
 
 const GroceryStore = () => {
   const services = [
@@ -58,8 +58,10 @@ const GroceryStore = () => {
             <p className="text-xl lg:text-2xl text-white mb-8">
               Specialized accounting and data management services designed specifically for grocery stores and food retailers.
             </p>
-            <Button size="lg" className="bg-[hsl(var(--green-hsl))] text-white hover:bg-[hsl(var(--green-hsl)/90)] font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
+            <Button size="lg" className="bg-[hsl(var(--green-hsl))] text-white hover:bg-[hsl(var(--electric-blue-hsl))] font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
               Get Started Today
+              <ArrowRight className="w-5 h-5 ml-2" />
+
             </Button>
           </div>
         </div>
@@ -143,11 +145,13 @@ const GroceryStore = () => {
               Let us help you streamline operations, reduce costs, and increase profitability.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-[hsl(var(--green-hsl))] text-white hover:bg-[hsl(var(--green-hsl)/90)] font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
+              <Button size="lg" className="bg-[hsl(var(--green-hsl))] text-white hover:bg-[hsl(var(--electric-blue-hsl))] font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
                 Schedule Consultation
+                <ArrowRight className="w-5 h-5 ml-2" />
               </Button>
-              <Button size="lg" className="border-2 border-[hsl(var(--green-hsl))] text-[hsl(var(--green-hsl))] hover:bg-[hsl(var(--green-hsl))] hover:text-white font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
+              <Button size="lg" className="border-2 border-[hsl(var(--green-hsl))] text-[hsl(var(--green-hsl))] hover:bg-[hsl(var(--electric-blue-hsl))] hover:text-white font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
                 Learn More
+                <ArrowRight className="w-5 h-5 ml-2" />
               </Button>
             </div>
           </div>
