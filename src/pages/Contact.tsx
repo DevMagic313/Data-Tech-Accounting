@@ -61,19 +61,20 @@ const Contact = () => {
       <section className="py-20 bg-gradient-to-br from-purple-100 via-indigo-50 to-blue-100 animate-gradient-x">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16">
-            <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Contact <span className="text-[hsl(var(--electric-blue-hsl))]">Data tech & Accounting</span>
+            <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6 animate-fade-in-up flex items-center justify-center gap-3">
+              <Mail className="w-8 h-8 sm:w-10 sm:h-10 text-purple-500 animate-pulse" />
+              <span>Contact <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-500 to-blue-500">Data tech & Accounting</span></span>
             </h1>
-            <p className="text-xl text-slate-700 font-medium max-w-3xl mx-auto">
+            <p className="text-xl text-slate-700 font-medium max-w-3xl mx-auto animate-fade-in-up animation-delay-200">
               Ready to transform your business finances? Get in touch with our team of experts. 
               We're here to answer your questions and help you get started.
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-12">
+          <div className="grid lg:grid-cols-2 gap-12 animate-fade-in-up animation-delay-300">
             {/* Contact Form */}
-            <div className="bg-white p-8 rounded-2xl shadow-lg border border-[hsl(var(--teal-blue-hsl)/30)]">
-              <h2 className="text-2xl font-bold text-[hsl(var(--maroon-hsl))] mb-6">Send us a Message</h2>
+            <div className="bg-white p-8 rounded-2xl shadow-lg border border-indigo-200 hover:shadow-xl transition-all duration-300">
+              <h2 className="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2"><Send className="w-5 h-5 text-purple-500" /> Send us a Message</h2>
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="grid md:grid-cols-2 gap-4">
                   <div>
@@ -159,9 +160,9 @@ const Contact = () => {
                   />
                 </div>
 
-                <Button type="submit" className="w-full bg-[hsl(var(--electric-blue-hsl))] hover:bg-[hsl(var(--teal-blue-hsl))] text-white transition-all duration-300" disabled={isSubmitting}>
-                  <Send className="w-4 h-4 mr-2" />
+                <Button type="submit" disabled={isSubmitting} className="w-full bg-gradient-to-r from-purple-500 to-blue-500 hover:from-blue-500 hover:to-purple-500 text-white shadow-lg hover:shadow-xl transition-all duration-300">
                   {isSubmitting ? 'Sending...' : 'Send Message'}
+                  <Send className="ml-2 h-4 w-4 animate-pulse" />
                 </Button>
               </form>
             </div>
