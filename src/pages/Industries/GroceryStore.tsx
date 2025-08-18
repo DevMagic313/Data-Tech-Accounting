@@ -48,17 +48,17 @@ const GroceryStore = () => {
       <Navbar />
       
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-r from-green-600 to-emerald-600 text-white">
+      <section className="py-20 bg-gradient-to-br from-slate-900 to-slate-800 text-white">
         <div className="container mx-auto px-6 text-center">
           <div className="max-w-4xl mx-auto">
-            <ShoppingCart className="w-16 h-16 mx-auto mb-6 text-green-200" />
-            <h1 className="text-4xl lg:text-6xl font-bold mb-6">
+            <ShoppingCart className="w-16 h-16 mx-auto mb-6 text-white" />
+            <h1 className="text-4xl lg:text-6xl font-bold mb-6 text-white">
               Grocery Store Solutions
             </h1>
-            <p className="text-xl lg:text-2xl text-green-100 mb-8">
+            <p className="text-xl lg:text-2xl text-white mb-8">
               Specialized accounting and data management services designed specifically for grocery stores and food retailers.
             </p>
-            <Button size="lg" className="bg-white text-green-600 hover:bg-green-50">
+            <Button size="lg" className="bg-[hsl(var(--green-hsl))] text-white hover:bg-[hsl(var(--green-hsl)/90)] font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
               Get Started Today
             </Button>
           </div>
@@ -72,7 +72,7 @@ const GroceryStore = () => {
             <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 mb-6">
               Our Grocery Store Services
             </h2>
-            <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+            <p className="text-xl text-slate-700 max-w-3xl mx-auto">
               We understand the unique challenges of grocery retail and provide tailored solutions to help you succeed.
             </p>
           </div>
@@ -82,10 +82,10 @@ const GroceryStore = () => {
               <Card key={index} className="hover:shadow-lg transition-shadow">
                 <CardHeader>
                   <div className="flex items-center gap-4">
-                    <div className="bg-green-100 p-3 rounded-lg">
-                      <service.icon className="w-6 h-6 text-green-600" />
+                    <div className="bg-[hsl(var(--green-hsl)/15%)] p-3 rounded-full">
+                      <service.icon className="w-6 h-6 text-[hsl(var(--green-hsl))]" />
                     </div>
-                    <CardTitle className="text-xl">{service.title}</CardTitle>
+                    <CardTitle className="text-xl text-slate-900">{service.title}</CardTitle>
                   </div>
                 </CardHeader>
                 <CardContent>
@@ -93,8 +93,10 @@ const GroceryStore = () => {
                   <ul className="space-y-2">
                     {service.features.map((feature, idx) => (
                       <li key={idx} className="flex items-center gap-2">
-                        <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                        <span className="text-sm text-slate-600">{feature}</span>
+                        <div className="w-4 h-4 bg-[hsl(var(--green-hsl)/30%)] rounded-full flex items-center justify-center">
+                          <div className="w-2 h-2 bg-[hsl(var(--green-hsl))] rounded-full"></div>
+                        </div>
+                        <span className="text-sm text-slate-700">{feature}</span>
                       </li>
                     ))}
                   </ul>
@@ -106,20 +108,22 @@ const GroceryStore = () => {
       </section>
 
       {/* Benefits Section */}
-      <section className="py-20 bg-green-50">
+      <section className="py-20 bg-slate-50">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 mb-6">
               Why Choose Our Grocery Store Solutions?
             </h2>
-            <p className="text-xl text-slate-600 mb-12">
+            <p className="text-xl text-slate-700 mb-12">
               Our specialized approach helps grocery stores operate more efficiently and profitably.
             </p>
             
             <div className="grid md:grid-cols-2 gap-6">
               {benefits.map((benefit, index) => (
                 <div key={index} className="flex items-start gap-4 p-4 bg-white rounded-lg shadow-sm">
-                  <Shield className="w-5 h-5 text-green-500 mt-1 flex-shrink-0" />
+                  <div className="w-8 h-8 bg-[hsl(var(--green-hsl)/30%)] rounded-full flex items-center justify-center flex-shrink-0">
+                    <Shield className="w-4 h-4 text-[hsl(var(--green-hsl))]" />
+                  </div>
                   <p className="text-slate-700">{benefit}</p>
                 </div>
               ))}
@@ -129,20 +133,20 @@ const GroceryStore = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-green-600 to-emerald-600 text-white">
+      <section className="py-20 bg-gradient-to-br from-slate-900 to-slate-800 text-white">
         <div className="container mx-auto px-6 text-center">
           <div className="max-w-3xl mx-auto">
-            <h2 className="text-3xl lg:text-4xl font-bold mb-6">
+            <h2 className="text-3xl lg:text-4xl font-bold mb-6 text-white">
               Ready to Transform Your Grocery Store?
             </h2>
-            <p className="text-xl text-green-100 mb-8">
+            <p className="text-xl text-white mb-8">
               Let us help you streamline operations, reduce costs, and increase profitability.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-white text-green-600 hover:bg-green-50">
+              <Button size="lg" className="bg-[hsl(var(--green-hsl))] text-white hover:bg-[hsl(var(--green-hsl)/90)] font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
                 Schedule Consultation
               </Button>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-green-600">
+              <Button size="lg" className="border-2 border-[hsl(var(--green-hsl))] text-[hsl(var(--green-hsl))] hover:bg-[hsl(var(--green-hsl))] hover:text-white font-semibold px-8 py-3 shadow-lg hover:shadow-xl transition-all duration-300">
                 Learn More
               </Button>
             </div>
