@@ -13,7 +13,7 @@ const Blog = () => {
       author: "Sarah Johnson",
       date: "March 15, 2024",
       category: "Tax Planning",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
       readTime: "5 min read"
     },
     {
@@ -22,7 +22,7 @@ const Blog = () => {
       author: "Michael Chen",
       date: "March 12, 2024",
       category: "Data Analytics",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
       readTime: "7 min read"
     },
     {
@@ -31,7 +31,7 @@ const Blog = () => {
       author: "Jennifer Williams",
       date: "March 8, 2024",
       category: "Bookkeeping",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
       readTime: "6 min read"
     },
     {
@@ -40,7 +40,7 @@ const Blog = () => {
       author: "David Martinez",
       date: "March 5, 2024",
       category: "Financial Management",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1579170053380-58828d634a30?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
       readTime: "8 min read"
     },
     {
@@ -49,7 +49,7 @@ const Blog = () => {
       author: "Lisa Thompson",
       date: "March 1, 2024",
       category: "Technology",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
       readTime: "10 min read"
     },
     {
@@ -58,7 +58,7 @@ const Blog = () => {
       author: "Robert Kim",
       date: "February 28, 2024",
       category: "Financial Planning",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
       readTime: "9 min read"
     }
   ];
@@ -76,13 +76,13 @@ const Blog = () => {
       
       <main>
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
+        <section className="py-20 bg-gradient-to-br from-fuchsia-100 via-violet-100 to-cyan-100 animate-gradient-x">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6">
-                Our <span className="text-cyan-500">Blog</span>
+              <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6 animate-fade-in-up">
+                Our <span className="text-gradient bg-clip-text text-transparent bg-gradient-to-r from-fuchsia-500 to-cyan-500">Blog</span>
               </h1>
-              <p className="text-xl text-slate-600 mb-8 max-w-3xl mx-auto">
+              <p className="text-xl text-slate-700 mb-8 max-w-3xl mx-auto animate-fade-in-up animation-delay-200">
                 Stay updated with the latest insights, tips, and trends in accounting, 
                 finance, and business management from our team of experts.
               </p>
@@ -122,9 +122,13 @@ const Blog = () => {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
               {blogPosts.map((post, index) => (
-                <article key={index} className="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden hover:shadow-xl transition-shadow">
-                  <div className="aspect-video bg-gradient-to-br from-slate-200 to-slate-300 flex items-center justify-center">
-                    <span className="text-slate-500 text-sm">Blog Image</span>
+                <article key={index} className="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 animate-fade-in-up" style={{animationDelay: `${index * 100}ms`}}>
+                  <div className="aspect-video overflow-hidden">
+                    <img 
+                      src={post.image} 
+                      alt={post.title} 
+                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                    />
                   </div>
                   
                   <div className="p-6">
