@@ -12,18 +12,18 @@ const Retail = () => {
       
       <main>
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-br from-[hsl(var(--sunset-yellow-hsl)/10)] to-[hsl(var(--hot-pink-hsl)/5)]">
+        <section className="py-20 bg-gradient-to-r from-pink-100 via-rose-50 to-red-100 animate-gradient-x">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl mx-auto text-center">
-              <ShoppingBag className="w-20 h-20 text-[hsl(var(--sunset-yellow-hsl))] mx-auto mb-6" />
-              <h1 className="text-4xl lg:text-6xl font-bold text-[hsl(var(--maroon-hsl))] mb-6">
-                Retail <span className="text-[hsl(var(--hot-pink-hsl))]">Business Solutions</span>
+              <ShoppingBag className="w-20 h-20 text-pink-500 mx-auto mb-6 animate-pulse" />
+              <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6 animate-fade-in-up">
+                Retail <span className="bg-clip-text text-transparent bg-gradient-to-r from-pink-500 to-rose-500">Business Solutions</span>
               </h1>
-              <p className="text-xl text-[hsl(var(--teal-blue-hsl))] font-medium mb-8 max-w-3xl mx-auto">
+              <p className="text-xl text-slate-700 font-medium mb-8 max-w-3xl mx-auto animate-fade-in-up animation-delay-200">
                 Comprehensive financial management and analytics solutions designed specifically 
                 for retail businesses, from small boutiques to large chains.
               </p>
-              <Button className="bg-[hsl(var(--hot-pink-hsl))] hover:bg-[hsl(var(--maroon-hsl))] text-white px-8 py-3 text-lg">
+              <Button className="bg-gradient-to-r from-pink-500 to-rose-500 hover:from-rose-500 hover:to-pink-500 text-white px-8 py-3 text-lg shadow-lg hover:shadow-xl transition-all duration-300 animate-fade-in-up animation-delay-300">
                 Get Retail Solutions
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
