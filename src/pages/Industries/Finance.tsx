@@ -12,18 +12,18 @@ const Finance = () => {
       
       <main>
         {/* Hero Section */}
-        <section className="py-20">
+        <section className="py-20 bg-gradient-to-r from-emerald-100 via-teal-50 to-cyan-100 animate-gradient-x">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl lg:text-6xl font-bold text-[hsl(var(--maroon-hsl))] mb-6 flex items-center justify-center gap-3">
-                <DollarSign className="w-10 h-10 text-[hsl(var(--green-hsl))]" />
-                <span>Financial Services <span className="text-[hsl(var(--green-hsl))]">Solutions</span></span>
+              <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6 flex items-center justify-center gap-3 animate-fade-in-up">
+                <DollarSign className="w-10 h-10 text-[hsl(var(--green-hsl))] animate-pulse" />
+                <span>Financial Services <span className="bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 to-teal-500">Solutions</span></span>
               </h1>
-              <p className="text-xl text-[hsl(var(--maroon-hsl)/80%)] font-medium mb-8 max-w-3xl mx-auto">
+              <p className="text-xl text-slate-700 font-medium mb-8 max-w-3xl mx-auto animate-fade-in-up animation-delay-200">
                 Specialized accounting and compliance solutions for financial institutions, 
                 investment firms, and fintech companies.
               </p>
-              <Button className="bg-[hsl(var(--maroon-hsl))] hover:bg-[hsl(var(--electric-blue-hsl))] text-white px-8 py-3 text-lg transition-all duration-300">
+              <Button className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-teal-500 hover:to-emerald-600 text-white px-8 py-3 text-lg transition-all duration-300 shadow-lg hover:shadow-xl animate-fade-in-up animation-delay-300">
                 Get Finance Solutions
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
