@@ -12,20 +12,20 @@ const Healthcare = () => {
       
       <main>
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-br from-[hsl(var(--teal-blue-hsl)/10%)] to-[hsl(var(--electric-blue-hsl)/10%)]">
+        <section className="py-20 bg-gradient-to-r from-purple-100 via-indigo-50 to-blue-100 animate-gradient-x">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl mx-auto text-center">
-              <div className="mb-6 mx-auto">
+              <div className="mb-6 mx-auto animate-pulse">
                 <Heart className="w-16 h-16 text-[hsl(var(--purple-hsl))]" />
               </div>
-              <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6">
-                Healthcare <span className="text-[hsl(var(--electric-blue-hsl))]">Financial Solutions</span>
+              <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6 animate-fade-in-up">
+                Healthcare <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-indigo-500">Financial Solutions</span>
               </h1>
-              <p className="text-xl text-[hsl(var(--maroon-hsl)/80%)] mb-8 max-w-3xl mx-auto">
+              <p className="text-xl text-slate-700 mb-8 max-w-3xl mx-auto animate-fade-in-up animation-delay-200">
                 Specialized accounting and financial management services tailored for healthcare providers, 
                 medical practices, and healthcare organizations.
               </p>
-              <Button className="bg-[hsl(var(--electric-blue-hsl))] hover:bg-[hsl(var(--electric-blue-hsl)/90%)] text-white px-8 py-3 text-lg">
+              <Button className="bg-gradient-to-r from-purple-600 to-indigo-500 hover:from-indigo-500 hover:to-purple-600 text-white px-8 py-3 text-lg shadow-lg hover:shadow-xl transition-all duration-300 animate-fade-in-up animation-delay-300">
                 Get Healthcare Solutions
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
