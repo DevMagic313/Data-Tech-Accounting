@@ -58,13 +58,13 @@ const Contact = () => {
     <div className="min-h-screen bg-gradient-to-br from-[hsl(var(--teal-blue-hsl)/10)] to-[hsl(var(--electric-blue-hsl)/5)]">
       <Navbar />
       
-      <section className="py-20">
+      <section className="py-20 bg-gradient-to-br from-purple-100 via-indigo-50 to-blue-100 animate-gradient-x">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16">
-            <h1 className="text-4xl lg:text-6xl font-bold text-[hsl(var(--maroon-hsl))] mb-6">
+            <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6">
               Contact <span className="text-[hsl(var(--electric-blue-hsl))]">Data tech & Accounting</span>
             </h1>
-            <p className="text-xl text-[hsl(var(--teal-blue-hsl))] font-medium max-w-3xl mx-auto">
+            <p className="text-xl text-slate-700 font-medium max-w-3xl mx-auto">
               Ready to transform your business finances? Get in touch with our team of experts. 
               We're here to answer your questions and help you get started.
             </p>
