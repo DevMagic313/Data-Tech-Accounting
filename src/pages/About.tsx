@@ -10,49 +10,50 @@ const About = () => {
       <Navbar />
       
       <main>
-        <section className="py-20">
+        <section className="py-20 bg-gradient-to-r from-teal-100 via-cyan-50 to-blue-100 animate-gradient-x">
           <div className="container mx-auto px-6">
             <div className="text-center mb-16">
-              <h1 className="text-4xl lg:text-6xl font-bold text-[hsl(var(--maroon-hsl))] mb-6">
-                About <span className="text-[hsl(var(--electric-blue-hsl))]">Data Tech & Accounting</span>
+              <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6 animate-fade-in-up flex items-center justify-center gap-3">
+                <Users className="w-8 h-8 sm:w-10 sm:h-10 text-teal-500 animate-pulse" />
+                <span>About <span className="bg-clip-text text-transparent bg-gradient-to-r from-teal-500 to-blue-500">Data Tech & Accounting</span></span>
               </h1>
-              <p className="text-xl text-[hsl(var(--maroon-hsl))] font-medium max-w-3xl mx-auto">
+              <p className="text-xl text-slate-700 font-medium max-w-3xl mx-auto animate-fade-in-up animation-delay-200">
                 We're a team of certified accounting professionals and data analysts dedicated to transforming 
                 how businesses manage their finances through intelligent, data-driven solutions.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-              <div className="text-center">
-                <h2 className="text-xl font-semibold mb-2 text-[hsl(var(--maroon-hsl))] flex items-center justify-center gap-2">
-                  <Users className="w-6 h-6 text-[hsl(var(--electric-blue-hsl))]" aria-hidden="true" />
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16 animate-fade-in-up animation-delay-300">
+              <div className="text-center bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1" style={{animationDelay: '100ms'}}>
+                <h2 className="text-xl font-semibold mb-2 text-slate-900 flex items-center justify-center gap-2">
+                  <Users className="w-6 h-6 text-teal-500" aria-hidden="true" />
                   <span>Expert Team</span>
                 </h2>
-                <p className="text-[hsl(var(--maroon-hsl)/80%)] font-medium">Certified professionals with years of experience</p>
+                <p className="text-slate-600 font-medium">Certified professionals with years of experience</p>
               </div>
               
-              <div className="text-center">
-                <h2 className="text-xl font-semibold mb-2 text-[hsl(var(--maroon-hsl))] flex items-center justify-center gap-2">
-                  <Award className="w-6 h-6 text-[hsl(var(--sunset-yellow-hsl))]" aria-hidden="true" />
+              <div className="text-center bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1" style={{animationDelay: '200ms'}}>
+                <h2 className="text-xl font-semibold mb-2 text-slate-900 flex items-center justify-center gap-2">
+                  <Award className="w-6 h-6 text-amber-500" aria-hidden="true" />
                   <span>Quality Assured</span>
                 </h2>
-                <p className="text-[hsl(var(--maroon-hsl)/80%)] font-medium">Rigorous quality control processes</p>
+                <p className="text-slate-600 font-medium">Rigorous quality control processes</p>
               </div>
               
-              <div className="text-center">
-                <h2 className="text-xl font-semibold mb-2 text-[hsl(var(--maroon-hsl))] flex items-center justify-center gap-2">
-                  <Clock className="w-6 h-6 text-[hsl(var(--hot-pink-hsl))]" aria-hidden="true" />
+              <div className="text-center bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1" style={{animationDelay: '300ms'}}>
+                <h2 className="text-xl font-semibold mb-2 text-slate-900 flex items-center justify-center gap-2">
+                  <Clock className="w-6 h-6 text-blue-500" aria-hidden="true" />
                   <span>Timely Delivery</span>
                 </h2>
-                <p className="text-[hsl(var(--maroon-hsl)/80%)] font-medium">Meet all deadlines with precision</p>
+                <p className="text-slate-600 font-medium">Meet all deadlines with precision</p>
               </div>
               
-              <div className="text-center">
-                <h2 className="text-xl font-semibold mb-2 text-[hsl(var(--maroon-hsl))] flex items-center justify-center gap-2">
-                  <Shield className="w-6 h-6 text-[hsl(var(--maroon-hsl))]" aria-hidden="true" />
-                  <span>Secure & Compliant</span>
+              <div className="text-center bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1" style={{animationDelay: '400ms'}}>
+                <h2 className="text-xl font-semibold mb-2 text-slate-900 flex items-center justify-center gap-2">
+                  <Shield className="w-6 h-6 text-green-500" aria-hidden="true" />
+                  <span>Data Security</span>
                 </h2>
-                <p className="text-[hsl(var(--maroon-hsl)/80%)] font-medium">Bank-level security and full compliance</p>
+                <p className="text-slate-600 font-medium">Your financial data is always protected</p>
               </div>
             </div>
 
