@@ -7,25 +7,23 @@ import { Button } from '@/components/ui/button';
 
 const Finance = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-50 to-white">
+    <div className="min-h-screen bg-gradient-to-b from-[hsl(var(--teal-blue-hsl)/10)] to-[hsl(var(--green-hsl)/5)]">
       <Navbar />
       
       <main>
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-br from-green-50 to-emerald-50">
+        <section className="py-20">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl mx-auto text-center">
-              <div className="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
-                <DollarSign className="w-10 h-10 text-green-600" />
-              </div>
-              <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6">
-                Financial Services <span className="text-cyan-500">Solutions</span>
+              <h1 className="text-4xl lg:text-6xl font-bold text-[hsl(var(--maroon-hsl))] mb-6 flex items-center justify-center gap-3">
+                <DollarSign className="w-10 h-10 text-[hsl(var(--green-hsl))]" />
+                <span>Financial Services <span className="text-[hsl(var(--green-hsl))]">Solutions</span></span>
               </h1>
-              <p className="text-xl text-slate-600 mb-8 max-w-3xl mx-auto">
+              <p className="text-xl text-[hsl(var(--maroon-hsl)/80%)] font-medium mb-8 max-w-3xl mx-auto">
                 Specialized accounting and compliance solutions for financial institutions, 
                 investment firms, and fintech companies.
               </p>
-              <Button className="bg-cyan-500 hover:bg-cyan-600 text-white px-8 py-3 text-lg">
+              <Button className="bg-[hsl(var(--maroon-hsl))] hover:bg-[hsl(var(--electric-blue-hsl))] text-white px-8 py-3 text-lg transition-all duration-300">
                 Get Finance Solutions
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
@@ -37,76 +35,100 @@ const Finance = () => {
         <section className="py-20">
           <div className="container mx-auto px-6">
             <div className="text-center mb-16">
-              <h2 className="text-3xl font-bold text-slate-900 mb-4">
+              <h2 className="text-3xl font-bold text-[hsl(var(--maroon-hsl))] mb-4">
                 Finance Industry Expertise
               </h2>
-              <p className="text-lg text-slate-600 max-w-2xl mx-auto">
+              <p className="text-lg text-[hsl(var(--maroon-hsl)/80%)] font-medium max-w-2xl mx-auto">
                 Comprehensive financial solutions tailored for the complex needs of financial services
               </p>
             </div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               <div className="bg-white p-8 rounded-2xl shadow-lg border border-slate-200">
-                <Shield className="w-12 h-12 text-green-600 mb-4" />
-                <h3 className="text-xl font-semibold mb-4">Regulatory Compliance</h3>
-                <p className="text-slate-600 mb-4">
+                <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
+                  <div className="w-8 h-8 bg-[hsl(var(--green-hsl)/20%)] rounded-full flex items-center justify-center">
+                    <Shield className="w-5 h-5 text-[hsl(var(--green-hsl))]" />
+                  </div>
+                  <span>Regulatory Compliance</span>
+                </h3>
+                <p className="text-[hsl(var(--maroon-hsl)/80%)] font-medium mb-4">
                   Stay compliant with financial regulations and reporting requirements.
                 </p>
-                <ul className="space-y-2 text-sm text-slate-600">
+                <ul className="space-y-2 text-sm text-[hsl(var(--maroon-hsl)/80%)] font-medium">
                   <li className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-green-500" />
-                    SEC reporting
+                    <div className="w-5 h-5 bg-[hsl(var(--green-hsl)/20%)] rounded-full flex items-center justify-center">
+                      <CheckCircle className="w-3 h-3 text-[hsl(var(--green-hsl))]" />
+                    </div>
+                    <span className="text-slate-700">SEC reporting</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-green-500" />
-                    Anti-money laundering
+                    <div className="w-5 h-5 bg-[hsl(var(--green-hsl)/20%)] rounded-full flex items-center justify-center">
+                      <CheckCircle className="w-3 h-3 text-[hsl(var(--green-hsl))]" />
+                    </div>
+                    <span className="text-slate-700">Anti-money laundering</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-green-500" />
-                    Risk management
+                    <div className="w-5 h-5 bg-[hsl(var(--green-hsl)/20%)] rounded-full flex items-center justify-center">
+                      <CheckCircle className="w-3 h-3 text-[hsl(var(--green-hsl))]" />
+                    </div>
+                    <span className="text-slate-700">Risk management</span>
                   </li>
                 </ul>
               </div>
 
               <div className="bg-white p-8 rounded-2xl shadow-lg border border-slate-200">
-                <TrendingUp className="w-12 h-12 text-blue-600 mb-4" />
-                <h3 className="text-xl font-semibold mb-4">Investment Accounting</h3>
-                <p className="text-slate-600 mb-4">
+                <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
+                  <div className="w-8 h-8 bg-[hsl(var(--green-hsl)/20%)] rounded-full flex items-center justify-center">
+                    <TrendingUp className="w-5 h-5 text-[hsl(var(--green-hsl))]" />
+                  </div>
+                  <span>Investment Accounting</span>
+                </h3>
+                <p className="text-[hsl(var(--maroon-hsl)/80%)] font-medium mb-4">
                   Specialized accounting for investment portfolios and fund management.
                 </p>
-                <ul className="space-y-2 text-sm text-slate-600">
+                <ul className="space-y-2 text-sm text-[hsl(var(--maroon-hsl)/80%)] font-medium">
                   <li className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-green-500" />
-                    Portfolio valuation
+                    <div className="w-5 h-5 bg-[hsl(var(--green-hsl)/20%)] rounded-full flex items-center justify-center">
+                      <CheckCircle className="w-3 h-3 text-[hsl(var(--green-hsl))]" />
+                    </div>
+                    <span className="text-slate-700">Portfolio valuation</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-green-500" />
-                    Performance reporting
+                    <div className="w-5 h-5 bg-[hsl(var(--green-hsl)/20%)] rounded-full flex items-center justify-center">
+                      <CheckCircle className="w-3 h-3 text-[hsl(var(--green-hsl))]" />
+                    </div>
+                    <span className="text-slate-700">Performance reporting</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-green-500" />
-                    Fund administration
+                    <div className="w-5 h-5 bg-[hsl(var(--green-hsl)/20%)] rounded-full flex items-center justify-center">
+                      <CheckCircle className="w-3 h-3 text-[hsl(var(--green-hsl))]" />
+                    </div>
+                    <span className="text-slate-700">Fund administration</span>
                   </li>
                 </ul>
               </div>
 
               <div className="bg-white p-8 rounded-2xl shadow-lg border border-slate-200">
-                <FileText className="w-12 h-12 text-purple-600 mb-4" />
-                <h3 className="text-xl font-semibold mb-4">Financial Reporting</h3>
-                <p className="text-slate-600 mb-4">
+                <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
+                  <div className="w-8 h-8 bg-[hsl(var(--green-hsl)/20%)] rounded-full flex items-center justify-center">
+                    <FileText className="w-5 h-5 text-[hsl(var(--green-hsl))]" />
+                  </div>
+                  <span>Financial Reporting</span>
+                </h3>
+                <p className="text-[hsl(var(--maroon-hsl)/80%)] font-medium mb-4">
                   Comprehensive financial reporting and analysis for stakeholders.
                 </p>
-                <ul className="space-y-2 text-sm text-slate-600">
+                <ul className="space-y-2 text-sm text-[hsl(var(--maroon-hsl)/80%)] font-medium">
                   <li className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-green-500" />
+                    <CheckCircle className="w-4 h-4 text-[hsl(var(--green-hsl))]" />
                     GAAP compliance
                   </li>
                   <li className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-green-500" />
+                    <CheckCircle className="w-4 h-4 text-[hsl(var(--green-hsl))]" />
                     Audit preparation
                   </li>
                   <li className="flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4 text-green-500" />
+                    <CheckCircle className="w-4 h-4 text-[hsl(var(--green-hsl))]" />
                     Investor reporting
                   </li>
                 </ul>
